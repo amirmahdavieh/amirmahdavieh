@@ -1,16 +1,14 @@
 ### 🚀 Amir Hossein Mahdavieh | AI & Software Engineer  
 
-👋 Hi there! I'm **Amir Hossein Mahdavieh**, a final-year **Computer Engineering** student at **Ege University**, passionate about **Artificial Intelligence, Machine Learning, and Software Development**.  
+👋 Hi there! I'm Amir Hossein Mahdavieh, a Master’s student in Computer Science at RPTU Kaiserslautern–Landau, with a strong focus on Artificial Intelligence, Machine Learning, and Software Development.  
 
-🔍 My expertise spans across **deep learning, NLP, computer vision, and databases**, and I love building **intelligent systems** that solve real-world problems.  
-
-## 🔭 I’m currently working on...  
-- My **undergraduate thesis**: "Leveraging LLMs for Automated ERD from natural language requirements"   
+🔍 My expertise spans across **deep learning, NLP, computer vision, and database systems**, and I love building **intelligent systems** that solve real-world problems.  
+   
 
 ## 🛠️ Tech Stack  
 - **Programming:** Python, Java, C#  
 - **AI & ML:** scikit-learn, OpenCV, YOLOv8
-- **LLMs:** Langchain, LangGraph
+- **LLMs:** Langchain, n8n
 - **NLP:** Transformers, Named Entity Recognition (NER), Sentiment Analysis  
 - **Graph Databases:** Neo4j, Cypher  
 - **Web & Backend:** FastAPI, Flask, Blazor, DevExpress XAF  
