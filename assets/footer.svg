@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Contact">
+<title>Contact</title>
+<defs>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#1E3A8A"/><stop offset="0.5" stop-color="#3B82F6"/><stop offset="1" stop-color="#1E3A8A"/>
+  </linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1E3A8A" stop-opacity="0.35"/><stop offset="0.6" stop-color="#0B1220" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  text { font-family: Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 2.4px; fill: #60A5FA; }
+  .h { font-size: 26px; font-weight: 700; fill: #F1F5F9; letter-spacing: -0.3px; }
+  .body { font-size: 15px; fill: #94A3B8; }
+  .label { font-size: 11px; font-weight: 600; letter-spacing: 1.8px; fill: #64748B; }
+  .val { font-size: 15px; font-weight: 500; fill: #F1F5F9; }
+  .tile { font-size: 14px; font-weight: 500; fill: #F1F5F9; }
+  .cat { font-size: 13px; font-weight: 600; fill: #94A3B8; }
+  .num { font-size: 12px; font-weight: 600; fill: #64748B; letter-spacing: 1px; }
+  .ev { font-size: 18px; font-weight: 700; fill: #F1F5F9; }
+  .topic { font-size: 14px; fill: #94A3B8; }
+  .pill { font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
+  .chip { font-size: 13.5px; font-weight: 500; fill: #CBD5E1; }
+</style>
+<rect x="0.5" y="0.5" width="999" height="189" rx="18" fill="#0B1220" stroke="#1F2A44"/>
+<rect x="0.5" y="0.5" width="999" height="189" rx="18" fill="url(#glow)"/>
+<rect x="40" y="0" width="920" height="2" fill="url(#edge)"/>
+<text x="500" y="70" text-anchor="middle" class="eyebrow">LET'S CONNECT</text><text x="500" y="108" text-anchor="middle" class="h">Open to working student roles, internships and research</text><text x="500" y="142" text-anchor="middle" class="body">Beyond engineering: advanced pianist, performing at international festivals and competitions.</text></svg>
