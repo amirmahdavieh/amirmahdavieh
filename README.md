@@ -105,23 +105,13 @@ transforming complex information into practical solutions.
 
 ## Areas of Interest
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <strong>Artificial Intelligence</strong><br/><br/>
-      Large Language Models<br/>
-      Applied Machine Learning<br/>
-      Intelligent Systems
-    </td>
-    <td align="center" width="50%">
-      <strong>Data Engineering</strong><br/><br/>
-      Data Pipelines<br/>
-      Information Systems<br/>
-      Data Modeling<br/>
-      Data Processing
-    </td>
-  </tr>
-</table>
+| Artificial Intelligence | Data Engineering |
+|:---|:---|
+| Large Language Models (LLMs) | Data Pipelines & ETL |
+| Applied Machine Learning | Information Systems |
+| Intelligent Systems | Data Modeling & Transformation |
+| Natural Language Processing | Database Systems |
+| AI Agents & Automation | Data Processing & Analytics |
 
 ---
 
