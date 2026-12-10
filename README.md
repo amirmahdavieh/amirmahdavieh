@@ -19,87 +19,75 @@
 <br/>
 
 <!-- ===================== ABOUT ===================== -->
-## 👋 About Me
+## About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
+I'm a Computer Science Master's student at **RPTU Kaiserslautern-Landau**, specializing in **Intelligent Systems** and **Information Systems**. I work where artificial intelligence, software engineering and data engineering meet: building intelligent applications, designing data-driven systems and turning complex information into practical solutions.
 
-I'm a **Computer Science Master's student** at **RPTU Kaiserslautern-Landau**, specializing in **Intelligent Systems** and **Information Systems**.
-
-I work at the intersection of **artificial intelligence**, **software engineering** and **data engineering**: building intelligent applications, designing data-driven systems and turning complex information into practical solutions.
-
-</td>
-<td width="42%" valign="top">
-
-🎓 **M.Sc.** Computer Science · RPTU<br/>
-🏛️ **B.Sc.** Computer Engineering · Ege University<br/>
-🔭 **Exploring** data pipelines, distributed systems, scalable backends & LLM apps<br/>
-📍 **Based in** Germany<br/>
-🤝 **Open to** working student roles, internships & research
-
-</td>
-</tr>
-</table>
+| | |
+|:--|:--|
+| **Education** | M.Sc. Computer Science, RPTU Kaiserslautern-Landau |
+| **Background** | B.Sc. Computer Engineering, Ege University |
+| **Currently exploring** | Data pipelines, distributed systems, scalable backend architectures, LLM-powered applications |
+| **Based in** | Germany |
 
 <br/>
 
 <!-- ===================== TECH STACK ===================== -->
-## 🛠️ Tech Stack
+## Tech Stack
 
 <table>
 <tr>
-<td align="center" width="170"><b>💻 Languages</b></td>
+<td width="180"><b>Languages</b></td>
 <td>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=3776AB"/>
+<img src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=ED8B00"/>
+<img src="https://img.shields.io/badge/C%23-1E293B?style=for-the-badge&logo=dotnet&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/SQL-1E293B?style=for-the-badge&logo=postgresql&logoColor=60A5FA"/>
 </td>
 </tr>
 <tr>
-<td align="center"><b>🧠 LLMs & AI Apps</b></td>
+<td width="180"><b>LLMs &amp; AI Apps</b></td>
 <td>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1E293B?style=for-the-badge&logo=langchain&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/n8n-1E293B?style=for-the-badge&logo=n8n&logoColor=EA4B71"/>
+<img src="https://img.shields.io/badge/FAISS-1E293B?style=for-the-badge&logo=meta&logoColor=60A5FA"/>
 </td>
 </tr>
 <tr>
-<td align="center"><b>🗄️ Data Engineering</b></td>
+<td width="180"><b>Data Engineering</b></td>
 <td>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white"/>
-<img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/ETL-2563EB?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-1E293B?style=for-the-badge&logo=postgresql&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/dbt-1E293B?style=for-the-badge&logo=dbt&logoColor=FF694B"/>
+<img src="https://img.shields.io/badge/Neo4j-1E293B?style=for-the-badge&logo=neo4j&logoColor=4581C3"/>
+<img src="https://img.shields.io/badge/Supabase-1E293B?style=for-the-badge&logo=supabase&logoColor=3FCF8E"/>
+<img src="https://img.shields.io/badge/ETL-1E293B?style=for-the-badge&logo=databricks&logoColor=60A5FA"/>
 </td>
 </tr>
 <tr>
-<td align="center"><b>📊 Machine Learning</b></td>
+<td width="180"><b>Machine Learning</b></td>
 <td>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-1E293B?style=for-the-badge&logo=scikitlearn&logoColor=F7931E"/>
+<img src="https://img.shields.io/badge/NumPy-1E293B?style=for-the-badge&logo=numpy&logoColor=4DABCF"/>
+<img src="https://img.shields.io/badge/Pandas-1E293B?style=for-the-badge&logo=pandas&logoColor=E70488"/>
 </td>
 </tr>
 <tr>
-<td align="center"><b>⚙️ Backend</b></td>
+<td width="180"><b>Backend</b></td>
 <td>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-1E293B?style=for-the-badge&logo=fastapi&logoColor=009688"/>
+<img src="https://img.shields.io/badge/Flask-1E293B?style=for-the-badge&logo=flask&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/.NET-1E293B?style=for-the-badge&logo=dotnet&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/Blazor-1E293B?style=for-the-badge&logo=blazor&logoColor=A78BFA"/>
 </td>
 </tr>
 <tr>
-<td align="center"><b>🧰 Tools</b></td>
+<td width="180"><b>Tools</b></td>
 <td>
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude_Code-1E293B?style=for-the-badge&logo=claude&logoColor=D97757"/>
+<img src="https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=F05032"/>
+<img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED"/>
+<img src="https://img.shields.io/badge/Maven-1E293B?style=for-the-badge&logo=apachemaven&logoColor=C71A36"/>
 </td>
 </tr>
 </table>
@@ -107,77 +95,36 @@ I work at the intersection of **artificial intelligence**, **software engineerin
 <br/>
 
 <!-- ===================== ACHIEVEMENTS ===================== -->
-## 🏆 Research & Achievements
+## Research &amp; Achievements
 
-<table>
-<tr>
-<td align="center" width="25%">
-<h3>🥇</h3>
-<b>TUM Science Hackathon</b><br/>
-<sub>Category Winner<br/>Sustainable Networking Platform</sub>
-</td>
-<td align="center" width="25%">
-<h3>🔬</h3>
-<b>TÜBİTAK 2209-A</b><br/>
-<sub>Research project on<br/>LLM-powered database modeling</sub>
-</td>
-<td align="center" width="25%">
-<h3>🚀</h3>
-<b>TEKNOFEST 2024</b><br/>
-<sub>Finalist<br/>AI in Transportation</sub>
-</td>
-<td align="center" width="25%">
-<h3>💬</h3>
-<b>Girişim Vadisi</b><br/>
-<sub>Finalist<br/>NLP Competition</sub>
-</td>
-</tr>
-</table>
+| Event | Result | Topic |
+|:--|:--|:--|
+| **TUM Science Hackathon** | Category Winner | Sustainable Networking Platform |
+| **TÜBİTAK 2209-A** | Research Project | LLM-powered database modeling |
+| **TEKNOFEST 2024** | Finalist | Artificial Intelligence in Transportation |
+| **Girişim Vadisi** | Finalist | Natural Language Processing |
 
 <br/>
 
 <!-- ===================== INTERESTS ===================== -->
-## 🎯 Areas of Interest
+## Areas of Interest
 
-<table>
-<tr>
-<th width="50%">🤖 Artificial Intelligence</th>
-<th width="50%">🔄 Data Engineering</th>
-</tr>
-<tr>
-<td valign="top">
+**Artificial Intelligence** &nbsp;—&nbsp; Large Language Models · AI Agents &amp; Automation · Natural Language Processing · Applied Machine Learning · Intelligent Systems
 
-- Large Language Models (LLMs)
-- AI Agents & Automation
-- Natural Language Processing
-- Applied Machine Learning
-- Intelligent Systems
-
-</td>
-<td valign="top">
-
-- Data Pipelines & ETL
-- Data Modeling & Transformation
-- Database Systems
-- Data Processing & Analytics
-- Information Systems
-
-</td>
-</tr>
-</table>
+**Data Engineering** &nbsp;—&nbsp; Data Pipelines &amp; ETL · Data Modeling &amp; Transformation · Database Systems · Data Processing &amp; Analytics · Information Systems
 
 <br/>
 
 <!-- ===================== BEYOND ===================== -->
-## 🎹 Beyond Engineering
+## Beyond Engineering
 
-Outside of tech, I'm an **advanced pianist** who has performed at international music festivals and competitions. I also love hackathons, exploring new technologies and collaborating on interdisciplinary projects.
+Outside of tech, I'm an advanced pianist who has performed at international music festivals and competitions. I also enjoy hackathons, exploring new technologies and collaborating on interdisciplinary projects.
 
 <br/>
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <b>💼 Open to working student positions, internships, research opportunities and technical collaborations.</b><br/><br/>
+  <b>Open to working student positions, internships, research opportunities and technical collaborations.</b><br/><br/>
   <a href="https://www.linkedin.com/in/amir-hossein-mahdavieh-357780218/"><img src="https://img.shields.io/badge/Let's_connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:amir.mahdavieh79@gmail.com"><img src="https://img.shields.io/badge/Say_hello-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
